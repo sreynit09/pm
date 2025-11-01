@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/style.css">
+  </head>
+  <body>
+
+<h2 id="message">Hello!</h2>
+<ul id="list"></ul>
+<button onclick="changeColor()">Change Background</button>
+<script>
+  function changeColor() {
+    document.body.style.backgroundColor = "lightblue";
+  }
+</script>
+
+<button onclick="showNumbers()">Show Even Numbers</button>
+<script>
+  function showNumbers() {
+    let list = document.getElementById("list");
+    list.innerHTML = ""; // clear previous
+    for (let i = 1; i <= 10; i++) {
+      if (i % 2 === 0) {
+        let li = document.createElement("li");
+        li.innerText = i + " is even";
+        list.appendChild(li);
+      }
+    }
+  }
+</script>
+
+<button onclick="changeText()">Click to Change</button>
+
+<script>
+  function changeText() {
+    document.getElementById("message").innerText = "You clicked the button!";
+  }
+</script>
+
+  </body>
+</html>
